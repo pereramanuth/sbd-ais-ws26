@@ -22,7 +22,7 @@ RUN apk --no-cache add ca-certificates
 COPY --from=builder /app/ordersystem /root/ordersystem
 
 # Expose the application port if needed (adjust if your app uses a specific port)
-EXPOSE 8080
+EXPOSE 3000
 
 # Command to run the binary
 ENTRYPOINT ["./ordersystem"]
